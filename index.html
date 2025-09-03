@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Learning Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <!-- Left Panel: Login & Logo -->
+    <div class="left-panel">
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331980.png" alt="LMS Logo" />
+        <h1>LMS Portal</h1>
+      </div>
+
+      <div class="login-panel">
+        <h2>User Login</h2>
+        <form>
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter your username" required />
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required />
+
+          <button type="submit">Login</button>
+
+          <div class="extra-links">
+            <a href="#">Forgot Password?</a>
+          </div>
+
+          <div class="social-login">
+            <p>Or login with</p>
+            <button class="btn-google" aria-label="Login with Google">
+              <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png" alt="Google logo" />
+              Google
+            </button>
+            <button class="btn-facebook" aria-label="Login with Facebook">
+              <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook logo" />
+              Facebook
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Right Panel: Courses and Announcements -->
+    <div class="right-panel">
+      <!-- Courses Section -->
+      <section class="courses-section section">
+        <h3>Available Courses</h3>
+        <ul class="courses-list">
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png" alt="Programming icon" />
+            <div>
+              <strong>Introduction to Programming</strong>
+              <p>Learn the basics of programming with Python.</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055672.png" alt="Web Dev icon" />
+            <div>
+              <strong>Web Development Basics</strong>
+              <p>Build your first websites with HTML, CSS & JavaScript.</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" alt="Database icon" />
+            <div>
+              <strong>Database Management Systems</strong>
+              <p>Understand relational databases and SQL.</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/1234/1234477.png" alt="Data Structures icon" />
+            <div>
+              <strong>Data Structures and Algorithms</strong>
+              <p>Learn how to organize and process data efficiently.</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/1337/1337564.png" alt="Software icon" />
+            <div>
+              <strong>Software Engineering Principles</strong>
+              <p>Explore software design and development lifecycle.</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/3193/3193787.png" alt="AI icon" />
+            <div>
+              <strong>Artificial Intelligence Basics</strong>
+              <p>Introduction to AI concepts and machine learning.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Announcements Section -->
+      <section class="announcements-section section">
+        <h3>Announcements</h3>
+        <div class="announcement">New course on Machine Learning starting next week!</div>
+        <div class="announcement">Mid-term exams scheduled for June 10th - 15th.</div>
+        <div class="announcement">Submit your assignments by Friday, May 30th.</div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
